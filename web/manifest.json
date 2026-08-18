@@ -1,0 +1,11 @@
+{
+  "name": "Trading Terminal",
+  "short_name": "Terminal",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B0E13",
+  "theme_color": "#0B0E13",
+  "description": "Simulated equity trading terminal",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
