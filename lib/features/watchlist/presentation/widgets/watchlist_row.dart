@@ -8,12 +8,6 @@ import '../../../../core/widgets/live_quote_builder.dart';
 import '../../../../core/widgets/price_flash.dart';
 import '../../../market/domain/entities/quote.dart';
 
-/// One watchlist row.
-///
-/// The row is keyed by symbol and holds no price of its own — the live numbers
-/// live inside [LiveQuoteBuilder]. Reordering therefore moves a widget that has
-/// no price state to carry, which is why a dragged row can never display
-/// another stock's tick.
 class WatchlistRow extends StatelessWidget {
   const WatchlistRow({
     super.key,

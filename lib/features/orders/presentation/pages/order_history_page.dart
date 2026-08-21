@@ -9,11 +9,9 @@ import '../../domain/entities/order_side.dart';
 import '../../domain/entities/trade_order.dart';
 import '../bloc/order_history_cubit.dart';
 
-/// The order book: every fill, newest first.
 class OrderHistoryPage extends StatelessWidget {
   const OrderHistoryPage({super.key, this.embedded = false});
 
-  /// True when shown as a bottom-navigation tab (no back button).
   final bool embedded;
 
   @override

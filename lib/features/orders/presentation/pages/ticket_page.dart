@@ -12,12 +12,6 @@ import '../widgets/quantity_field.dart';
 import '../widgets/side_selector.dart';
 import '../widgets/ticket_price_header.dart';
 
-/// Buy/Sell ticket for a single instrument.
-///
-/// The page is deliberately split into small selector-driven widgets: the price
-/// header owns the live LTP, the value strip owns quantity x LTP, and the
-/// button owns validity. A tick therefore repaints two small rows, never the
-/// whole form.
 class TicketPage extends StatelessWidget {
   const TicketPage({super.key});
 

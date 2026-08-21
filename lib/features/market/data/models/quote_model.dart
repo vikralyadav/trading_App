@@ -1,7 +1,6 @@
 import '../../../../core/money/money.dart';
 import '../../domain/entities/quote.dart';
 
-/// Serialisation boundary for [Quote]. Entities stay free of JSON concerns.
 class QuoteModel {
   const QuoteModel({
     required this.symbol,

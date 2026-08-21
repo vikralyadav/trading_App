@@ -1,6 +1,5 @@
 import '../../../../core/money/money.dart';
 
-/// One price print emitted by the feed.
 class MarketTick {
   const MarketTick({required this.symbol, required this.price});
 

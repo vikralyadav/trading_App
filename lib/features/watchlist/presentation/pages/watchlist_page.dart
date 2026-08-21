@@ -129,8 +129,6 @@ class WatchlistPage extends StatelessWidget {
 
   Widget _list(BuildContext context, Watchlist watchlist) {
     return ReorderableListView.builder(
-      // Handles are explicit: a long-press anywhere would fight with tap-to-
-      // trade on a row the user is trying to open.
       buildDefaultDragHandles: false,
       padding: const EdgeInsets.only(bottom: 24),
       itemCount: watchlist.symbols.length,
@@ -141,8 +139,6 @@ class WatchlistPage extends StatelessWidget {
         child: child,
       ),
       onReorder: (int oldIndex, int newIndex) {
-        // ReorderableListView reports the target index *before* the dragged row
-        // is removed, so shift it down when moving forward.
         final int target = newIndex > oldIndex ? newIndex - 1 : newIndex;
         context.read<WatchlistBloc>().add(
               WatchlistSymbolsReordered(
@@ -155,8 +151,6 @@ class WatchlistPage extends StatelessWidget {
       itemBuilder: (BuildContext context, int index) {
         final String symbol = watchlist.symbols[index];
         return WatchlistRow(
-          // Keying by symbol keeps each row bound to its own price stream
-          // across reorders.
           key: ValueKey<String>('${watchlist.id}:$symbol'),
           symbol: symbol,
           index: index,

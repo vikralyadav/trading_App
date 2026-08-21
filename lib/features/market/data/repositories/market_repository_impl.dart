@@ -10,14 +10,7 @@ import '../datasources/market_local_data_source.dart';
 import '../datasources/mock_market_feed.dart';
 import '../models/quote_model.dart';
 
-/// Owns the book and fans it out to the UI.
-///
-/// The important part of this class is the **decoupling of ingest from
-/// delivery**. Ticks are applied to the in-memory book the instant they arrive
-/// (so an order submitted at any microsecond is priced at the true LTP), but
-/// listeners are only notified once per [AppConstants.uiFlushInterval] with the
-/// latest value per symbol. Raising the feed to 200 ticks/sec therefore does
-/// not raise the widget rebuild count at all.
+
 class MarketRepositoryImpl implements MarketRepository {
   MarketRepositoryImpl({
     required MockMarketFeed feed,

@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import '../../../../app/theme/app_theme.dart';
 import '../../domain/entities/watchlist.dart';
 
-/// Horizontal selector for the user's watchlists.
 class WatchlistTabBar extends StatelessWidget {
   const WatchlistTabBar({
     super.key,

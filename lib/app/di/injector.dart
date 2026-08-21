@@ -25,7 +25,6 @@ import '../../features/watchlist/domain/usecases/watchlist_usecases.dart';
 final GetIt sl = GetIt.instance;
 
 Future<void> configureDependencies() async {
-  // ---- Infrastructure ---------------------------------------------------
   final SharedPreferences preferences = await SharedPreferences.getInstance();
   sl.registerLazySingleton<KeyValueStore>(
     () => SharedPreferencesStore(preferences),
@@ -45,7 +44,7 @@ Future<void> configureDependencies() async {
     () => OrderLocalDataSourceImpl(sl<KeyValueStore>()),
   );
 
-  // ---- Repositories -----------------------------------------------------
+
   sl.registerLazySingleton<MarketRepository>(
     () => MarketRepositoryImpl(
       feed: MockMarketFeed(),
