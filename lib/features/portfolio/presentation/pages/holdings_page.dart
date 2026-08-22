@@ -22,9 +22,7 @@ class HoldingsPage extends StatelessWidget {
         actions: const <Widget>[_SortMenu()],
       ),
       body: BlocBuilder<HoldingsBloc, HoldingsState>(
-        // The list itself is rebuilt only when the ranking or the positions
-        // change — not on every tick. Per-row numbers come from each row's own
-        // stream subscription.
+
         buildWhen: (HoldingsState previous, HoldingsState current) =>
             previous.holdings != current.holdings ||
             previous.status != current.status,
@@ -66,7 +64,7 @@ class HoldingsPage extends StatelessWidget {
   }
 }
 
-/// Isolated so a change in the aggregate repaints the card and nothing else.
+
 class _SummaryHeader extends StatelessWidget {
   const _SummaryHeader();
 

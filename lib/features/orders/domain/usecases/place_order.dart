@@ -23,16 +23,7 @@ class PlaceOrderParams {
   final int quantity;
 }
 
-/// Executes a simulated market order.
-///
-/// The sequence is deliberate and entirely synchronous up to the write:
-///   1. read the LTP once and freeze it — this is the execution price,
-///   2. re-validate against the live wallet and holdings,
-///   3. move cash and shares,
-///   4. append to the order book.
-///
-/// Nothing is awaited between (1) and (3), so a tick that lands mid-submit can
-/// never execute the order at a price the user was not charged for.
+
 class PlaceOrder {
   const PlaceOrder({
     required MarketRepository marketRepository,

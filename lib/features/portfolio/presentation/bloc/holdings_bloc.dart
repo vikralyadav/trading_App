@@ -14,14 +14,6 @@ import '../../domain/repositories/portfolio_repository.dart';
 part 'holdings_event.dart';
 part 'holdings_state.dart';
 
-/// Owns the *ordering* and the *totals* of the holdings screen — not the
-/// per-row numbers.
-///
-/// Each row subscribes to its own symbol and repaints itself, so a tick on
-/// RELIANCE does not rebuild the INFY row. This bloc only emits when the
-/// ranking or an aggregate actually changes; because the state is an Equatable
-/// value, a flush that leaves both untouched is silently dropped by bloc and
-/// costs zero rebuilds.
 class HoldingsBloc extends Bloc<HoldingsEvent, HoldingsState> {
   HoldingsBloc({
     required PortfolioRepository portfolioRepository,

@@ -2,12 +2,7 @@ import 'package:equatable/equatable.dart';
 
 import '../../../../core/money/money.dart';
 
-/// One open position.
-///
-/// The position stores **total invested cost**, not an average price. Average
-/// price is derived on read. Keeping the total exact means a sequence of buys
-/// at odd prices can never accumulate rounding error into the books; only the
-/// displayed average is rounded, and only at the moment it is displayed.
+
 class Holding extends Equatable {
   const Holding({
     required this.symbol,

@@ -8,9 +8,7 @@ import '../../domain/repositories/portfolio_repository.dart';
 import '../datasources/portfolio_local_data_source.dart';
 import '../models/portfolio_model.dart';
 
-/// Offline-first: the in-memory [Portfolio] is the working copy the UI reads,
-/// and every mutation writes through to disk before the future completes, so a
-/// confirmed order is a durable order.
+
 class PortfolioRepositoryImpl implements PortfolioRepository {
   PortfolioRepositoryImpl(this._local);
 

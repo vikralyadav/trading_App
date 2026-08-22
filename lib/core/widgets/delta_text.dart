@@ -4,8 +4,7 @@ import '../../app/theme/app_theme.dart';
 import '../money/money.dart';
 import '../money/money_format.dart';
 
-/// `+12.40 (+0.42%)` in the movement colour. Used for both day change and P&L
-/// so the two always read identically.
+
 class DeltaText extends StatelessWidget {
   const DeltaText({
     super.key,

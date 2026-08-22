@@ -4,12 +4,7 @@ import '../../app/theme/app_theme.dart';
 import '../constants/app_constants.dart';
 import '../money/money.dart';
 
-/// Tints its child green or red for a moment whenever [value] changes.
-///
-/// The tint is driven by an `AnimationController` rather than by rebuilding, so
-/// the fade runs on the compositor side of the widget tree: the child is passed
-/// through `AnimatedBuilder`'s `child` slot and is never rebuilt during the
-/// animation.
+
 class PriceFlash extends StatefulWidget {
   const PriceFlash({
     super.key,

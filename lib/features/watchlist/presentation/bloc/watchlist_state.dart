@@ -12,8 +12,6 @@ class WatchlistState extends Equatable {
   final WatchlistStatus status;
   final WatchlistCollection collection;
 
-  /// Transient, user-facing problem (duplicate name, storage error). Cleared
-  /// once shown.
   final String? errorMessage;
 
   List<Watchlist> get watchlists => collection.items;

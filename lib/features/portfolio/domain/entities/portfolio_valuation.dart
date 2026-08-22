@@ -3,11 +3,6 @@ import 'package:equatable/equatable.dart';
 import '../../../../core/money/money.dart';
 import 'holding.dart';
 
-/// Portfolio totals at one instant.
-///
-/// Both the summary header and the individual rows are computed from the same
-/// price map through the same per-row arithmetic, which is what guarantees the
-/// header always equals the sum of the rows on screen.
 class PortfolioValuation extends Equatable {
   const PortfolioValuation({
     required this.invested,

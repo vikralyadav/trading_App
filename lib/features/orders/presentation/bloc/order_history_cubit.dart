@@ -17,8 +17,6 @@ class OrderHistoryState extends Equatable {
   List<Object?> get props => <Object?>[orders];
 }
 
-/// Read-only projection of the order book. Orders are appended by
-/// [PlaceOrder] through the repository, never by this cubit.
 class OrderHistoryCubit extends Cubit<OrderHistoryState> {
   OrderHistoryCubit(this._repository) : super(const OrderHistoryState()) {
     emit(OrderHistoryState(orders: _repository.current));

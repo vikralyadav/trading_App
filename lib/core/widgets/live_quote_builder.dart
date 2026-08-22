@@ -4,13 +4,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../features/market/domain/entities/quote.dart';
 import '../../features/market/domain/repositories/market_repository.dart';
 
-/// Subscribes to exactly one symbol and rebuilds only its own subtree.
-///
-/// This is the mechanism behind "only the affected cells visibly change": a
-/// price row is a const-ish widget whose live numbers sit behind one of these,
-/// so a tick on RELIANCE never marks the INFY row dirty. `initialData` comes
-/// from the synchronous snapshot so a row that scrolls into view paints the
-/// current price on its first frame instead of flashing a placeholder.
+
 class LiveQuoteBuilder extends StatelessWidget {
   const LiveQuoteBuilder({
     super.key,

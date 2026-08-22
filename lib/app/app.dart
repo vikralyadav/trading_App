@@ -15,10 +15,6 @@ import 'di/injector.dart';
 import 'home_page.dart';
 import 'theme/app_theme.dart';
 
-/// Root widget.
-///
-/// Repositories are provided above the blocs so any widget can reach the market
-/// book for a per-symbol subscription, while application state stays in blocs.
 class TradingApp extends StatefulWidget {
   const TradingApp({super.key});
 
@@ -39,8 +35,7 @@ class _TradingAppState extends State<TradingApp> with WidgetsBindingObserver {
     super.dispose();
   }
 
-  /// Stop burning cycles on a market nobody is watching, and flush the book so
-  /// the next cold start opens on the last known prices.
+
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     final MarketRepository market = sl<MarketRepository>();

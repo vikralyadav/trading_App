@@ -2,11 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Thin abstraction over the local key/value store.
-///
-/// Data sources depend on this instead of on `SharedPreferences` directly, so
-/// the storage engine can be swapped (Hive, sqflite, secure storage) without
-/// touching a single data source or repository.
+
 abstract class KeyValueStore {
   Future<Map<String, dynamic>?> readJson(String key);
 

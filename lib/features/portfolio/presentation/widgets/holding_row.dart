@@ -9,11 +9,7 @@ import '../../../../core/widgets/price_flash.dart';
 import '../../../market/domain/entities/quote.dart';
 import '../../domain/entities/holding.dart';
 
-/// One open position.
-///
-/// Quantity and average cost come from the bloc (they only change when an order
-/// fills). LTP, current value and P&L come from this row's own subscription, so
-/// a tick repaints one row instead of the list.
+
 class HoldingRow extends StatelessWidget {
   const HoldingRow({super.key, required this.holding, required this.onTap});
 

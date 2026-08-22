@@ -9,11 +9,6 @@ import '../../../market/domain/entities/quote.dart';
 import '../../domain/entities/watchlist.dart';
 import '../bloc/watchlist_bloc.dart';
 
-/// Picker over the 10 tradable instruments.
-///
-/// It reads the watchlist straight from the bloc, so the tick marks update as
-/// the user adds and removes without the sheet closing, and symbols keep their
-/// fixed order instead of jumping around under a finger mid-selection.
 class SymbolPickerSheet extends StatelessWidget {
   const SymbolPickerSheet({super.key, required this.watchlistId});
 

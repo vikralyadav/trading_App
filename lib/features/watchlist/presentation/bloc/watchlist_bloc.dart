@@ -10,11 +10,7 @@ import '../../domain/usecases/watchlist_usecases.dart';
 part 'watchlist_event.dart';
 part 'watchlist_state.dart';
 
-/// Holds the watchlist collection for the whole app.
-///
-/// Every handler follows the same shape: call a use case, then fold the result
-/// into either a new collection or an error message. The bloc never talks to
-/// storage and never builds a `Watchlist` itself.
+
 class WatchlistBloc extends Bloc<WatchlistEvent, WatchlistState> {
   WatchlistBloc({
     required LoadWatchlists loadWatchlists,

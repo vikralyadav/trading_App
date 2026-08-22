@@ -5,11 +5,7 @@ import '../../../../core/money/money.dart';
 import '../../../../core/money/money_format.dart';
 import '../../domain/entities/portfolio_valuation.dart';
 
-/// Aggregate header.
-///
-/// It is computed from the same price snapshot and the same per-position
-/// arithmetic as the rows below it, so the total on screen is always exactly
-/// the sum of the rows on screen.
+
 class PortfolioSummaryCard extends StatelessWidget {
   const PortfolioSummaryCard({
     super.key,

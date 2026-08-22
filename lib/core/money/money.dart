@@ -1,21 +1,12 @@
 import 'package:equatable/equatable.dart';
 
-/// An exact monetary amount.
-///
-/// Money is stored as a whole number of **paise** (1 rupee = 100 paise) so that
-/// every arithmetic operation in the app is integer arithmetic. Doubles are
-/// never used to hold or accumulate a balance, a price or a P&L figure, which
-/// removes any possibility of binary floating point drift becoming visible to
-/// the user (e.g. `0.1 + 0.2 = 0.30000000000000004`).
+///].
 class Money extends Equatable implements Comparable<Money> {
   const Money(this.paise);
 
-  /// Builds an amount from a rupee value. Rounds half away from zero.
   factory Money.fromRupees(num rupees) => Money((rupees * 100).round());
 
-  /// Parses user input such as `"1,234.5"` or `"99.99"`.
-  ///
-  /// Throws [FormatException] when the text is not a valid amount.
+
   factory Money.parse(String input) {
     final String text = input.trim().replaceAll(',', '').replaceAll('\u20B9', '');
     if (text.isEmpty) throw const FormatException('Amount is empty');

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Single-field dialog used for both creating and renaming.
 class WatchlistNameDialog extends StatefulWidget {
   const WatchlistNameDialog({
     super.key,

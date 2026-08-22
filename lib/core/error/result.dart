@@ -1,8 +1,6 @@
 import 'failure.dart';
 
-/// A tiny Either: a use case either succeeds with a value or fails with a
-/// [Failure]. Keeps error handling explicit instead of relying on exceptions
-/// crossing layer boundaries.
+
 sealed class Result<T> {
   const Result();
 

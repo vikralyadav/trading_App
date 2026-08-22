@@ -24,8 +24,7 @@ class HoldingsState extends Equatable {
 
   final HoldingsStatus status;
 
-  /// Already ranked according to [sort]. The list identity only changes when
-  /// the ranking or the positions change, never on every tick.
+
   final List<Holding> holdings;
 
   final Money cashBalance;

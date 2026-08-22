@@ -3,17 +3,10 @@ import '../../../../core/money/money.dart';
 import '../../../../core/money/money_format.dart';
 import '../entities/order_side.dart';
 
-/// The single definition of "is this order allowed?".
-///
-/// The ticket bloc calls it on every keystroke and on every price tick to drive
-/// inline errors; [PlaceOrder] calls it again at submission against the
-/// authoritative balance and LTP. Because both paths share this class, the
-/// button and the executor can never disagree.
+
 class OrderValidator {
   const OrderValidator();
 
-  /// Parses raw text into a share count. Fractional, negative, zero and junk
-  /// input all fail here, so they can never reach the executor.
   ParsedQuantity parseQuantity(String raw) {
     final String text = raw.trim();
     if (text.isEmpty) {
@@ -39,7 +32,6 @@ class OrderValidator {
     return ParsedQuantity.valid(parsed);
   }
 
-  /// Checks an already-parsed quantity against cash and holdings.
   ValidationFailure? check({
     required OrderSide side,
     required String symbol,

@@ -8,7 +8,6 @@ import '../models/trade_order_model.dart';
 class OrderRepositoryImpl implements OrderRepository {
   OrderRepositoryImpl(this._local);
 
-  /// Newest first — the order book is always read most-recent-first.
   static const int _maxStoredOrders = 500;
 
   final OrderLocalDataSource _local;

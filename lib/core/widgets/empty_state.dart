@@ -2,8 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/theme/app_theme.dart';
 
-/// An empty screen is an invitation to act, so every empty state names the one
-/// thing to do next and offers the control to do it.
+
 class EmptyState extends StatelessWidget {
   const EmptyState({
     super.key,

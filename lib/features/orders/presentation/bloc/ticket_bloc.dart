@@ -18,11 +18,7 @@ import '../../domain/usecases/place_order.dart';
 part 'ticket_event.dart';
 part 'ticket_state.dart';
 
-/// Drives one Buy/Sell ticket.
-///
-/// The bloc subscribes to this symbol only — not the whole book — so a busy
-/// market costs one rebuild of the price header per flush, and nothing else on
-/// the screen is touched.
+
 class TicketBloc extends Bloc<TicketEvent, TicketState> {
   TicketBloc({
     required MarketRepository marketRepository,

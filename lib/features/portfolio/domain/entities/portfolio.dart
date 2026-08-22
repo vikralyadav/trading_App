@@ -3,8 +3,7 @@ import 'package:equatable/equatable.dart';
 import '../../../../core/money/money.dart';
 import 'holding.dart';
 
-/// Cash plus open positions. Persisted and mutated as one unit so a crash can
-/// never leave the wallet debited without the holding existing.
+
 class Portfolio extends Equatable {
   const Portfolio({required this.cashBalance, required this.holdings});
 
@@ -32,9 +31,6 @@ class Portfolio extends Equatable {
         holdings: holdings ?? this.holdings,
       );
 
-  /// Applies a buy: cash out, position in. Positions stay in insertion order so
-  /// the holdings list does not jump around when the user is not sorting by a
-  /// live field.
   Portfolio withBuy(String symbol, int quantity, Money price) {
     final Money cost = price * quantity;
     final Holding? existing = holdingOf(symbol);
@@ -53,8 +49,6 @@ class Portfolio extends Equatable {
     return Portfolio(cashBalance: cashBalance - cost, holdings: next);
   }
 
-  /// Applies a sell: cash in, position reduced. A position that reaches zero is
-  /// dropped entirely rather than lingering as an empty row.
   Portfolio withSell(String symbol, int quantity, Money price) {
     final Holding? existing = holdingOf(symbol);
     if (existing == null) return this;

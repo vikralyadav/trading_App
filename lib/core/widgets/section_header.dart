@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/theme/app_theme.dart';
 
-/// A quiet, uppercase column-header strip for dense tables.
+
 class SectionHeader extends StatelessWidget {
   const SectionHeader({super.key, required this.children});
 
