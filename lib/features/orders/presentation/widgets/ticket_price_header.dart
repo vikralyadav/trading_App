@@ -8,10 +8,7 @@ import '../../../../core/widgets/live_quote_builder.dart';
 import '../../../../core/widgets/price_flash.dart';
 import '../../../market/domain/entities/quote.dart';
 
-/// Live LTP for the instrument being traded.
-///
-/// It subscribes directly to the symbol rather than reading the bloc, so price
-/// movement never rebuilds the quantity field or steals focus from it.
+
 class TicketPriceHeader extends StatelessWidget {
   const TicketPriceHeader({super.key, required this.symbol});
 

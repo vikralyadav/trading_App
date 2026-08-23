@@ -8,10 +8,6 @@ import '../../../../core/widgets/live_quote_builder.dart';
 import '../../../../core/widgets/price_flash.dart';
 import '../../domain/entities/quote.dart';
 
-/// One instrument on the market overview.
-///
-/// Everything outside [LiveQuoteBuilder] — the symbol, the company name, the
-/// tap target — is built once. Only the price block is rebuilt on a tick.
 class MarketQuoteTile extends StatelessWidget {
   const MarketQuoteTile({
     super.key,
