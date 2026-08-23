@@ -3,11 +3,8 @@ import 'package:flutter/material.dart';
 import '../../../../app/theme/app_theme.dart';
 import '../../../../core/constants/app_constants.dart';
 import '../../../../core/money/money_format.dart';
-import '../../domain/entities/order_side.dart';
 import '../../domain/entities/trade_order.dart';
 
-/// Post-trade confirmation. Every number here comes from the stored order, not
-/// from the live feed, so it still reads true minutes later.
 class OrderConfirmationPage extends StatelessWidget {
   const OrderConfirmationPage({super.key, required this.order});
 

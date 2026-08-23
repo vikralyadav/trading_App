@@ -5,7 +5,6 @@ import '../../../../app/router/app_router.dart';
 import '../../../../app/theme/app_theme.dart';
 import '../../../../core/money/money_format.dart';
 import '../../../../core/widgets/empty_state.dart';
-import '../../domain/entities/order_side.dart';
 import '../../domain/entities/trade_order.dart';
 import '../bloc/order_history_cubit.dart';
 

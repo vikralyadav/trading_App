@@ -1,11 +1,7 @@
-import 'dart:ui' show FontFeature;
+
 
 import 'package:flutter/material.dart';
 
-/// Palette for a dark trading terminal: a near-black slate ground so the only
-/// saturated colour on screen is price movement, plus a single amber accent for
-/// actions. Green/red are reserved exclusively for up/down — nothing else in
-/// the app is allowed to use them.
 class AppColors {
   const AppColors._();
 
